@@ -33,8 +33,7 @@ fields.py          uniform score-field interface: empirical, learned, perturbed,
 folds.py           fold location: mean-shift bracketing in reverse time + Newton on the
                    extended system [S=0, Jv=0, |v|=1]
 
-branches.py        continuation of critical points around a fold: branch through the fold, original
-                   maximum, newborn / parent maxima, labels by mean-shift (shared by the figure scripts)
+branches.py        continuation of critical points around a fold
 
 analysis.py        run the four tests
 
