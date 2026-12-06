@@ -17,7 +17,7 @@ BIBTEX
 |---|---|---|
 | 1 | At a fold, $dim \ ker H = 1$, $\omega_t = 1$, all non-null eigenvalues of $H$ are negative, W invertible| Proposition 5.2 |
 | 2 | Time-shift formula | Proposition 6.8, Remark 6.9 |
-| 3 | Kantororovich bound and modal leverage | Proposition 5.3, Remark 6.10  |
+| 3 | Fisher–soft mode misalignment, Kantorovich lower bound and modal leverage | Proposition 5.3, Remark 6.10  |
 | 4 | Effect of remote clusters in the perturbative regime | Proposition 7.5 |
 
 
