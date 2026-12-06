@@ -38,8 +38,7 @@ branches.py        continuation of critical points around a fold: branch through
 
 analysis.py        run the four tests
 
-generate_paths.py  reverse-time paths of a pair (Figure 4); also a library (integration, time grid,
-                   posteriors, plot style) for the other path scripts
+generate_paths.py  reverse-time paths of a pair (Figure 4)
 
 compare_learned.py t* of the first fold, empirical vs learned (Table 2)
 
