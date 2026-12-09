@@ -1,10 +1,18 @@
 # Density speciation events in Diffusion Models: Hessian critical directions and modal leverage
 
-This repository contains the code of the numerical experiments of the paper **Density speciation events in Diffusion Models: Hessian critical directions and modal leverage** (ARXIV LINK).
+This repository contains the code of the numerical experiments of the paper **Density speciation events in Diffusion Models: Hessian critical directions and modal leverage** (https://arxiv.org/abs/2612.11618).
 Please cite the paper, if you use the code. 
 
 ```
-BIBTEX
+@misc{marta2026densityspeciationeventsdiffusion,
+      title={Density speciation events in Diffusion Models: Hessian critical directions and modal leverage}, 
+      author={Alessio Marta and Paola Causin},
+      year={2026},
+      eprint={2612.11618},
+      archivePrefix={arXiv},
+      primaryClass={math.ST},
+      url={https://arxiv.org/abs/2612.11618}, 
+}
 ```
 
 
